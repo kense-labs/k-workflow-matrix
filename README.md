@@ -1,6 +1,6 @@
 # k-workflow-matrix
 
-K0943 · 矩阵展开 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0943 · 矩阵展开 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 CI 矩阵策略展开器，计算两轴笛卡尔积并扣除排除项，在组合数超限或被完全排除时返回结构化错误。
 
@@ -11,7 +11,7 @@ CI 矩阵策略展开器，计算两轴笛卡尔积并扣除排除项，在组�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import workflow_matrix;`：
 
 ```sh
-k add kense-labs/k-workflow-matrix --version "^0.1.0"
+k add kense-labs/k-workflow-matrix --version "^0.1.1"
 k lock
 k audit
 ```
