@@ -1,4 +1,4 @@
-namespace core;
+namespace workflow_matrix_core;
 
 import std;
 

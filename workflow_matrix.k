@@ -1,7 +1,7 @@
 namespace workflow_matrix;
 
 import std;
-import .internal.core;
+import .internal.workflow_matrix_core;
 
 struct MatrixPlan {
     ok:               bool = false,
@@ -21,7 +21,7 @@ fn expand_axes(axis_a: i64, axis_b: i64, excludes: i64, max_jobs: i64) -> Matrix
     if axis_a <= 0 || axis_b <= 0 || excludes < 0 || max_jobs <= 0 {
         return MatrixPlan { ok: false, rc: 1, .. };
     }
-    let raw = core::raw_combos(axis_a, axis_b);
+    let raw = workflow_matrix_core::raw_combos(axis_a, axis_b);
     let eff = raw - excludes;
     let effective = eff;
     if effective <= 0 || effective > max_jobs {
