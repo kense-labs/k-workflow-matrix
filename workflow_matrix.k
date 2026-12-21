@@ -10,14 +10,14 @@ struct MatrixPlan {
     excluded_applied: i64  = 0,
 }
 
-fn matrix_diagnostic(rc: i64) -> const u8[:] {
+inline fn matrix_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_matrix_axes"; }
     if rc == 2 { return "matrix_empty_or_exceeds_limit"; }
     return "unknown_error";
 }
 
-fn expand_axes(axis_a: i64, axis_b: i64, excludes: i64, max_jobs: i64) -> MatrixPlan {
+inline fn expand_axes(axis_a: i64, axis_b: i64, excludes: i64, max_jobs: i64) -> MatrixPlan {
     if axis_a <= 0 || axis_b <= 0 || excludes < 0 || max_jobs <= 0 {
         return MatrixPlan { ok: false, rc: 1, .. };
     }
